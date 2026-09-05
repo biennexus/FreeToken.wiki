@@ -1,0 +1,14 @@
+Welcome to the FreeToken wiki!
+
+FreeToken – Chạy model MoE 290B+ ngay trên PC gaming
+FreeToken là engine mã nguồn mở của FlashML, được thiết kế để biến GPU, CPU và RAM trên máy cá nhân thành một hệ thống suy luận MoE linh hoạt. Dự án hiện đạt khoảng 9.5K stars trên Tinix Repo Trending. (TiniX Repo Trending⁠￼)
+Điểm nổi bật:
+* Chạy model cực lớn: hỗ trợ các model MoE như DeepSeek-V4-Flash, GLM-5.2, Qwen3.8-Flash-Next trên phần cứng consumer. (GitHub⁠￼)
+* CPU + GPU co-execution: tự thích ứng theo băng thông, kết hợp expert caching và double-buffered streaming để tăng tốc inference.
+* Semantic-aware caching: tận dụng lại KV cache khi agent chỉnh sửa context, tool call hoặc thinking block, giảm tính toán lặp lại. (GitHub⁠￼)
+* Quản lý VRAM linh hoạt: tự phân bổ VRAM giữa expert cache và KV cache mà không cần restart engine.
+* API tương thích OpenAI & Anthropic, có thể kết nối trực tiếp với Codex, Claude Code, OpenCode, OpenClaw và các coding agent khác. (GitHub⁠￼)
+* Hỗ trợ RTX 30/40/50, hiện tập trung vào Linux/Windows + NVIDIA GPU. (GitHub⁠￼)
+FreeToken đặc biệt thú vị ở cách tiếp cận: không cố biến model lớn thành model nhỏ, mà tìm cách đưa model lớn xuống phần cứng mà developer đã sở hữu.
+Nếu đang muốn chạy DeepSeek, Qwen hay GLM cỡ lớn locally và xây dựng coding/AI agent không phụ thuộc cloud, FreeToken là dự án rất đáng thử.
+[#LocalAI](https://www.facebook.com/hashtag/localai?__cft__[0]=AZjJTdSOIA1HgSS-ISmU8V_1HYcVD0Lt5vzi_5lvr-AGbRH7blE3kSmZXJZK9Qecl27ssGKbNjuBiHq0IwBOyIi70OGxqsTr07KywbR3_knwbENBiGIZrJy_DB0nRyX8_7S0Ras0gk7BrBLMKHG5&__cft__[1]=AZjJTdSOIA1HgSS-ISmU8V_1HYcVD0Lt5vzi_5lvr-AGbRH7blE3kSmZXJZK9Qecl27ssGKbNjuBiHq0IwBOyIi70OGxqsTr07KywbR3_knwbENBiGIZrJy_DB0nRyX8_7S0Ras0gk7BrBLMKHG5&__tn__=*NK-R) [#MoE](https://www.facebook.com/hashtag/moe?__cft__[0]=AZjJTdSOIA1HgSS-ISmU8V_1HYcVD0Lt5vzi_5lvr-AGbRH7blE3kSmZXJZK9Qecl27ssGKbNjuBiHq0IwBOyIi70OGxqsTr07KywbR3_knwbENBiGIZrJy_DB0nRyX8_7S0Ras0gk7BrBLMKHG5&__cft__[1]=AZjJTdSOIA1HgSS-ISmU8V_1HYcVD0Lt5vzi_5lvr-AGbRH7blE3kSmZXJZK9Qecl27ssGKbNjuBiHq0IwBOyIi70OGxqsTr07KywbR3_knwbENBiGIZrJy_DB0nRyX8_7S0Ras0gk7BrBLMKHG5&__tn__=*NK-R) [#AIAgent](https://www.facebook.com/hashtag/aiagent?__cft__[0]=AZjJTdSOIA1HgSS-ISmU8V_1HYcVD0Lt5vzi_5lvr-AGbRH7blE3kSmZXJZK9Qecl27ssGKbNjuBiHq0IwBOyIi70OGxqsTr07KywbR3_knwbENBiGIZrJy_DB0nRyX8_7S0Ras0gk7BrBLMKHG5&__cft__[1]=AZjJTdSOIA1HgSS-ISmU8V_1HYcVD0Lt5vzi_5lvr-AGbRH7blE3kSmZXJZK9Qecl27ssGKbNjuBiHq0IwBOyIi70OGxqsTr07KywbR3_knwbENBiGIZrJy_DB0nRyX8_7S0Ras0gk7BrBLMKHG5&__tn__=*NK-R) [#TiniX](https://www.facebook.com/hashtag/tinix?__cft__[0]=AZjJTdSOIA1HgSS-ISmU8V_1HYcVD0Lt5vzi_5lvr-AGbRH7blE3kSmZXJZK9Qecl27ssGKbNjuBiHq0IwBOyIi70OGxqsTr07KywbR3_knwbENBiGIZrJy_DB0nRyX8_7S0Ras0gk7BrBLMKHG5&__cft__[1]=AZjJTdSOIA1HgSS-ISmU8V_1HYcVD0Lt5vzi_5lvr-AGbRH7blE3kSmZXJZK9Qecl27ssGKbNjuBiHq0IwBOyIi70OGxqsTr07KywbR3_knwbENBiGIZrJy_DB0nRyX8_7S0Ras0gk7BrBLMKHG5&__tn__=*NK-R)
